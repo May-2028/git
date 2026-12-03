@@ -1,0 +1,19 @@
+# ---- Keil MDK 编译中间文件（可由编译重新生成）----
+MDK-ARM/EncoderMotor_PID_Demo/
+*.o
+*.crf
+*.d
+*.lst
+*.lnp
+*.dep
+*.axf
+*.hex
+*.map
+*.htm
+*.sct
+*.uvguix.*
+JLinkLog.txt
+build_out.txt
+
+# ---- AI 助手工作目录（个人记录，不上传）----
+.workbuddy/
